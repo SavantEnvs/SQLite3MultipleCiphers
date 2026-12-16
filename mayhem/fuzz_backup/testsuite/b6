@@ -1,0 +1,1 @@
+create table t(a,b); insert into t values(1,'x'),(2,zeroblob(3000)); create index i on t(b);

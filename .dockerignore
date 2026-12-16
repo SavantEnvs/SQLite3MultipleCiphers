@@ -1,0 +1,6 @@
+# Commit-image build context: the full repo incl. .git; only local build outputs are dropped.
+# (No "build/": upstream tracks build files in build/.)
+mayhem/out/
+*.o
+*.a
+*.so
