@@ -1,0 +1,9 @@
+project: savantenvs/SQLite3MultipleCiphers
+target: fuzz_backup
+cmds:
+  - cmd: /mayhem/fuzz_backup
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_backup/testsuite

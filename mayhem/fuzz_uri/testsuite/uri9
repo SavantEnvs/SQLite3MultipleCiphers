@@ -1,0 +1,1 @@
+cipher=sqlcipher&legacy=1&kdf_iter=2&key=k&hmac_check=0

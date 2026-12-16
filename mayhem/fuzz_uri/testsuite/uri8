@@ -1,0 +1,1 @@
+cipher=sqlcipher&legacy=4&kdf_iter=2&plaintext_header_size=32&cipher_salt=x'00112233445566778899aabbccddeeff'&key=k
